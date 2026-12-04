@@ -1,31 +1,26 @@
-# Portafolio de Ángel Silva
+# Ángel Silva · Professional Portfolio
 
-Mi portafolio profesional reúne experiencia, proyectos y formación
-en informática, con un enfoque en soporte TI, sistemas de información,
-automatización y mejora de procesos.
+[Visit the portfolio](https://angeldjsv.github.io/) · [Español](https://angeldjsv.github.io/index-es.html)
 
-🌐 **Visitar el portafolio:** https://angeldjsv.github.io/
+IT support, information systems, Python, SQL, automation and process improvement. This portfolio brings together my professional experience, selected projects and education.
 
-## Qué encontrarás
+## Selected work
 
-- Presentación y enfoque profesional.
-- Proyectos de desarrollo y automatización.
-- Experiencia en soporte técnico y gestión de servicios TI.
-- Formación académica y cursos.
-- Currículum y medios de contacto.
+- **R.R. Payment Management System:** a desktop application built with Python, CustomTkinter and MySQL for sales, payments, balances and accounts receivable.
+- **GLPI implementation at CEACA:** contributions to a service desk and asset management pilot, including service catalogs, forms, permissions and inventory reviews.
+- **Personal finance automation:** income and expense tracking with iOS Shortcuts, Google Apps Script and Google Sheets.
 
-## Proyectos destacados
+## Explore
 
-### Sistema de información para la Cantina Escolar R.R.
-Aplicación de escritorio desarrollada con Python, CustomTkinter y MySQL
-para el control de ventas, pagos, saldos y cuentas por cobrar.
+The website includes project details, experience, skills, education, contact links and a printable résumé. English is the default language; the EN / ES selector remembers the visitor's choice. Both language versions can be read without JavaScript.
 
-### Implementación de GLPI en CEACA
-Experiencia de configuración de mesa de ayuda, catálogo de servicios,
-formularios, perfiles e inventario tecnológico.
+## Built with
 
-## Contacto
+HTML · CSS · JavaScript · GitHub Pages
 
-- Correo: angeldjsv@gmail.com
-- LinkedIn: https://www.linkedin.com/in/angeldjsv/
-- GitHub: https://github.com/angeldjsv
+## Contact
+
+- [Email](mailto:angeldjsv@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/angeldjsv/)
+- [GitHub](https://github.com/angeldjsv)
+
