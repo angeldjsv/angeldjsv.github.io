@@ -6,6 +6,8 @@ IT support, information systems, Python, SQL, automation and process improvement
 
 ## Selected work
 
+- **[MoviePlus](https://angeldjsv.github.io/movieplus.html):** Django movie catalogue, private library, community reviews and resumable TMDB imports. [Código y caso en español](https://angeldjsv.github.io/movieplus-es.html).
+
 - **R.R. Payment Management System:** a desktop application built with Python, CustomTkinter and MySQL for sales, payments, balances and accounts receivable.
 - **GLPI implementation at CEACA:** contributions to a service desk and asset management pilot, including service catalogs, forms, permissions and inventory reviews.
 - **Personal finance automation:** income and expense tracking with iOS Shortcuts, Google Apps Script and Google Sheets.
